@@ -3,6 +3,7 @@
 ##  Useful Links
 
 [Team Playlist](https://open.spotify.com/playlist/37i9dQZF1EJA3Asaw7focy?si=TnyxIppSTSm9dAAokU9JbA&pi=gp5DQIiVQyaOx)
+* Theme Song: 24K Magic, Bruno Mars
 
 [Documentation at the GitHub Wiki](<link here>)
 
