@@ -1,3 +1,5 @@
+<img width="346" height="212" alt="image" src="https://github.com/user-attachments/assets/f792eabd-59d9-46bd-af2e-98778014cc18" />
+
 ##  Useful Links
 
 [Team Playlist](https://open.spotify.com/playlist/37i9dQZF1EJA3Asaw7focy?si=TnyxIppSTSm9dAAokU9JbA&pi=gp5DQIiVQyaOx)
