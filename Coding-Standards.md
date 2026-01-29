@@ -12,7 +12,7 @@
 
 
 # Data Formats
-* Core data layer abstarced by https://www.convex.dev/ - ensures structured data both on the backend and frontend without time-consuming schema synchronization.
+* Core data layer abstracted by https://www.convex.dev/ - ensures structured data both on the backend and frontend without time-consuming schema synchronization.
 * For external APIs, type-safe JSON
 
 # Pull Requests
