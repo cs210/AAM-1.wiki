@@ -7,7 +7,7 @@
 * Defer to programming language default. E.g. Python uses snake_case, while TypeScript uses CamelCase
 
 # API naming conventions
-* /action-type>/specific-action; e.g., /delete/remove_user
+* /action-type/specific-action; e.g., /delete/remove_user
 * We may use convex.dev as our backend, so this may not be entirely applicable.
 
 
