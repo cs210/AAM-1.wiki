@@ -7,7 +7,7 @@
 * Defer to programming language default. E.g. Python uses snake_case, while TypeScript uses CamelCase
 
 # API naming conventions
-* /<action type>/<specific action>; e.g., /delete/remove_user
+* /action-type>/specific-action; e.g., /delete/remove_user
 * We may use convex.dev as our backend, so this may not be entirely applicable.
 
 
@@ -18,7 +18,7 @@
 # Pull Requests
 
 ## Branching
-Any new branch should be titled as: <type>/<username>-workarea.  For example, fix/jay-pose-estimation
+Any new branch should be titled as: type/username-workarea.  For example, fix/jay-pose-estimation
 
 ## Opening a PR
 * Create a PR template that is auto-generated upon opening PR. In this template we can follow a format similar to as so:
