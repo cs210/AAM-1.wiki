@@ -5,7 +5,9 @@
 [Team Playlist](https://open.spotify.com/playlist/37i9dQZF1EJA3Asaw7focy?si=TnyxIppSTSm9dAAokU9JbA&pi=gp5DQIiVQyaOx)
 * Theme Song: 24K Magic, Bruno Mars
 
-[Documentation at the GitHub Wiki](<link here>)
+[PRD Document](https://docs.google.com/document/d/1X-vZ_qCOz4hKOBL7TD2HVQco_EZ5506GWUuakP4or4w/edit?usp=sharing)
+
+[Coding Standards](https://github.com/cs210/AAM-1/wiki/Coding-Standards)
 
 [Code Repository](<link here>)
 
