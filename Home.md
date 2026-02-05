@@ -8,8 +8,8 @@
 [Code Repository](https://github.com/cs210/AAM-1)
 
 ## Project Summary
-**Team Name**: YAMI (Youth Art Museum Initiative)
-We are creating an open source engagement platform for youth to experience museums.
+**Team Name**: YAMI (You And Museum Initiative)
+We are creating an open source engagement platform to improve the museum experience and increase exposure for museums worldwide.
 
 ## Team Members
 
