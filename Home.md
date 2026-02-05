@@ -5,13 +5,7 @@
 [Team Playlist](https://open.spotify.com/playlist/37i9dQZF1EJA3Asaw7focy?si=TnyxIppSTSm9dAAokU9JbA&pi=gp5DQIiVQyaOx)
 * Theme Song: 24K Magic, Bruno Mars
 
-[PRD Document](https://docs.google.com/document/d/1X-vZ_qCOz4hKOBL7TD2HVQco_EZ5506GWUuakP4or4w/edit?usp=sharing)
-
-[Stakeholder interviews](https://docs.google.com/document/d/1T6LqhpVR2Qhjnx1TxSWnNDDVcW7qnab-f5F6_0JKkiQ/edit?usp=sharing)
-
-[Coding Standards](https://github.com/cs210/AAM-1/wiki/Coding-Standards)
-
-[Code Repository](<link here>)
+[Code Repository](https://github.com/cs210/AAM-1)
 
 ## Project Summary
 **Team Name**: YAMI (Youth Art Museum Initiative)
