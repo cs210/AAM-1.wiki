@@ -2,9 +2,6 @@
 
 ##  Useful Links
 
-[Team Playlist](https://open.spotify.com/playlist/37i9dQZF1EJA3Asaw7focy?si=TnyxIppSTSm9dAAokU9JbA&pi=gp5DQIiVQyaOx)
-* Theme Song: 24K Magic, Bruno Mars
-
 [Code Repository](https://github.com/cs210/AAM-1)
 
 [Team GDrive](https://drive.google.com/drive/folders/1HrBBDVg9yafkOxeBuNk_s8301KPjsygb?usp=sharing)
@@ -35,3 +32,8 @@ We're all available at the Stanford Slack organization, and via email!
 | Wanning Lu | Fullstack, ML/AI | Organized, team player | Project management, rapid prototyping | Feature bloat, sticking to initial plan | Blue Hat, 1 Bus |
 | Eduardo Moreno Adanez | Frontend, Design, UX | Calm, positive, good at putting out fires | Backend | Scrapping everything and restarting when necessary | Yellow Hat, Caltrain |
 | Ashley Raigosa | Backend, Infrastructure, ML/AI | Calm, focus on high level picture | Backend, project management | Feature creep | Blue Hat, Byke (bike share) |
+
+<hr />
+
+[Team Playlist](https://open.spotify.com/playlist/37i9dQZF1EJA3Asaw7focy?si=TnyxIppSTSm9dAAokU9JbA&pi=gp5DQIiVQyaOx)
+* Theme Song: 24K Magic, Bruno Mars
