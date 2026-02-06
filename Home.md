@@ -9,6 +9,8 @@
 
 [Team GDrive](https://drive.google.com/drive/folders/1HrBBDVg9yafkOxeBuNk_s8301KPjsygb?usp=sharing)
 
+[Meeting Notes](https://docs.google.com/document/d/1NsRv1zzEq9vBCacc0C_Sx0XQDxvFtkcV_N5dzLk0g9A/edit?usp=sharing)
+
 ## Project Summary
 **Team Name**: YAMI (You And Museum Initiative)
 We are creating an open source engagement platform to improve the museum experience and increase exposure for museums worldwide.
