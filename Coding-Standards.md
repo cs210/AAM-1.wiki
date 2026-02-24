@@ -18,7 +18,7 @@
 # Pull Requests
 
 ## Branching
-Any new branch should be titled as: type/username-workarea.  For example, fix/jay-pose-estimation
+Any new branch should be titled as: type/workarea.  For example, fix/pose-estimation
 
 ## Opening a PR
 * Create a PR template that is auto-generated upon opening PR. In this template we can follow a format similar to as so:
