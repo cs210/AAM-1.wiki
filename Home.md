@@ -1,8 +1,12 @@
-<img width="346" height="212" alt="image" src="https://github.com/user-attachments/assets/f792eabd-59d9-46bd-af2e-98778014cc18" />
+<img width="300" height="300" alt="image" src="img/logo/icon.png" />
+
+# Museum&
 
 ##  Useful Links
 
 [Code Repository](https://github.com/cs210/AAM-1)
+
+[Team PRD](https://docs.google.com/document/d/1X-vZ_qCOz4hKOBL7TD2HVQco_EZ5506GWUuakP4or4w/edit?tab=t.0#heading=h.9ya420cwic58)
 
 [Team GDrive](https://drive.google.com/drive/folders/1HrBBDVg9yafkOxeBuNk_s8301KPjsygb?usp=sharing)
 
@@ -11,7 +15,7 @@
 [Winter Quarter Prgoress](https://github.com/cs210/AAM-1/wiki/Winter-Quarter-Progress)
 
 ## Project Summary
-**Team Name**: YAMI (You And Museum Initiative)
+**Team Name**: Museum& 
 We are creating an open source engagement platform to improve the museum experience and increase exposure for museums worldwide.
 
 ## Team Members
