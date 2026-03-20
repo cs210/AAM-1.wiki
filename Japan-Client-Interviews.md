@@ -6,4 +6,5 @@
 
 # Junya Utsumi from Artizon Museum
 * Goal as a curator is to have people completely immersed in the exhibit and disconnect from their own lives. After visiting a museum, they should take some time to reflect on the experience and incorporate learnings into their own lives.
+* In-person discussion of pieces is preferred to online discussion.
 * One of the main pain points is that physical museum brochures and guides can be a hassle, but digitized versions are also insufficient. Having a digital guide with interactive features would be ideal.
