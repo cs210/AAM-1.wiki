@@ -9,9 +9,9 @@ Dashboard (with the auto fill tool): https://yami-stanford.vercel.app/en/dashboa
 <img width="1665" height="984" alt="Screenshot 2026-03-20 at 11 42 07 AM" src="https://github.com/user-attachments/assets/4f521262-43fe-42a3-82b0-1a07dc6da07d" />
 
 App
-<img width="1206" height="2622" alt="image" src="https://github.com/user-attachments/assets/25df0b85-f260-43ad-9558-249f97bf50bc" />
-<img width="1206" height="2622" alt="image" src="https://github.com/user-attachments/assets/d750a3cd-ac0a-43bc-a438-507831243583" />
-<img width="1206" height="2622" alt="image" src="https://github.com/user-attachments/assets/73a3f58e-9526-4693-95e1-ef8e25b1892d" />
+<img width="200" alt="Simulator Screenshot - iPhone 16 Pro - 2026-03-11 at 16 03 42" src="https://github.com/user-attachments/assets/117172e1-fa8d-4ae0-a395-59c641fdb6d8" />
+<img width="200" alt="Simulator Screenshot - iPhone 16 Pro - 2026-03-11 at 16 04 08" src="https://github.com/user-attachments/assets/2ed85f64-383b-4fae-8004-55cd6bf0c71d" />
+<img width="200" alt="Simulator Screenshot - iPhone 16 Pro - 2026-03-11 at 16 04 21" src="https://github.com/user-attachments/assets/fb16a262-cf17-4ebc-9a2b-cfe74665a2a7" />
 
 
 
