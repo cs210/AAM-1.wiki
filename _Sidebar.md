@@ -11,5 +11,6 @@
 [2/3 VC Meeting](https://docs.google.com/document/d/18HuDSptVlz7sBsNzO7uedzVcLzxvvNqRLLCEroSZ-R4/edit?usp=sharing)
 
 # Team Standards & Goals
+[Definitions of Success](https://docs.google.com/document/d/1hNc-51RYhXgok4scYoQAbEqMKuFl8d4nseFrXjOVyQU/edit?usp=sharing)\
 [OKRs and KPIs](https://docs.google.com/document/d/1-ViLfOJcxP5AvD_LcizJe1QRT7cl8ndMnfngCu06FRo/edit?usp=sharing)\
 [Coding Standards](https://github.com/cs210/AAM-1/wiki/Coding-Standards)
