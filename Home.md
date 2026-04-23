@@ -4,6 +4,8 @@
 
 ##  Useful Links
 
+[Our Promo Video](https://www.youtube.com/watch?v=gXYo-DUrCNw)
+
 [Code Repository](https://github.com/cs210/AAM-1)
 
 [Team PRD](https://docs.google.com/document/d/1X-vZ_qCOz4hKOBL7TD2HVQco_EZ5506GWUuakP4or4w/edit?tab=t.0#heading=h.9ya420cwic58)
