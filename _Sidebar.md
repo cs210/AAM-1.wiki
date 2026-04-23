@@ -1,3 +1,6 @@
+# Promo Video
+[Link](https://www.youtube.com/watch?v=gXYo-DUrCNw)
+
 # Customer Discovery
 [Customer Discovery Summary](https://docs.google.com/document/d/1639iSlprs7H7aPy8E9FPilQUnAVWp8umEVwOJoPdgXg/edit?usp=sharing)
 
