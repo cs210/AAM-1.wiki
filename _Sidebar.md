@@ -1,4 +1,4 @@
-# Promo Video
+# Advertising
 [Link](https://www.youtube.com/watch?v=gXYo-DUrCNw)
 
 # Customer Discovery
