@@ -1,4 +1,5 @@
-# Advertising
+# Launch
+[Test Plan](https://docs.google.com/document/d/1DblIbLTIHxaPMnU2sAm2nv4kWWsCM3g1f-irW0-MSr8/edit?usp=sharing)\
 [Promo Video](https://www.youtube.com/watch?v=gXYo-DUrCNw)
 
 # Customer Discovery
