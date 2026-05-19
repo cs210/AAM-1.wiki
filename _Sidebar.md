@@ -4,6 +4,7 @@
 [Test Plan](https://docs.google.com/document/d/1DblIbLTIHxaPMnU2sAm2nv4kWWsCM3g1f-irW0-MSr8/edit?usp=sharing)\
 [Breakathon Notes/Feedback](https://docs.google.com/document/d/18isNjd3qhLQGlnAawYVZZgMyi53rdQbXTf1yx7qoRSo/edit?usp=drive_link)\
 [Promo Video](https://www.youtube.com/watch?v=gXYo-DUrCNw)
+[Visual Search Repo](https://github.com/t-sekai/museum-search)
 
 # Customer Discovery
 [Customer Discovery Summary](https://docs.google.com/document/d/1639iSlprs7H7aPy8E9FPilQUnAVWp8umEVwOJoPdgXg/edit?usp=sharing)
