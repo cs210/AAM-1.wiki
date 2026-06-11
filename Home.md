@@ -16,6 +16,8 @@
 
 [Winter Quarter Progress](https://github.com/cs210/AAM-1/wiki/Winter-Quarter-Progress)
 
+[Visual Search Repo](https://github.com/t-sekai/museum-search)
+
 ## Project Summary
 **Team Name**: Museum& 
 We are creating an open source engagement platform to improve the museum experience and increase exposure for museums worldwide.
